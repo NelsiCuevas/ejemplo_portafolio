@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap'); /*importamos fuentes de google*/
+
+:root{    /*declaro variables*/
+    --color-primario: #000000;
+    --color-secundario: #F6F6F6;
+    --color-terciario: #22D4FD;
+    --color-hover: #272727;
+
+    --fuente-montserrat: "Montserrat", sans-serif;
+    --fuente-krona: "Krona One", sans-serif;
+}
+
+/*se cambia en todo el hmtl-- es reset */
+* {  
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: var(--color-primario); /* cambia el color del fondo */
+    color: var(--color-secundario); /* color texto */
+    /*height: 100vh; /*para que nuestra pa´+agina ocupe el 100 de altura*/
+    box-sizing: border-box;
+}
+
+.header{
+    padding: 2% 0% 0% 15%;
+
+}
+
+.header__menu{  /*separa home de sobre mi*/
+    display: flex;
+    gap: 80px;
+}
+
+.header__menu__link{
+    font-family: var(--fuente-montserrat);
+    /*font-size: 24px;*/
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-terciario);
+    text-decoration: none;
+}
+
+.presentacion{
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    padding: 6% 15%;
+    gap: 82px;
+}
+
+.presentacion__contenido{
+    width: 50%; /*loque donde se encuentra la info*/
+    display: flex;
+    flex-direction: column;  /*separa todo*/
+    gap: 40px; /*para seperar entre colunas*/
+}
+
+.presentacion__contenido__titulo{
+    font-size: 2.25rem; /*tamaño de la letra del titulo*/
+    font-family: var(--fuente-krona);
+}
+
+.titulo-destaque{  /* . significa clase y escribimos el nombre */
+    color: var(--color-terciario)  /* color texto de la clase */
+}
+
+.presentacion__contenido__texto {
+    font-size: 1.5rem; /*tamaño letra parrafo*/
+    font-family: var(--fuente-montserrat); /*tipo de letra*/
+}
+
+.presentacion__enlaces{
+    display:flex;
+    justify-content: space-between;
+    flex-direction: column; /*organiza los botones en vertical*/
+    align-items: center; /*para colocarlos centrados en la mitad de la pantalla*/
+    gap: 32px; /*espacio entre los botones*/
+}
+
+.presentacion__enlaces__subtitulo{
+    font-family: var(--fuente-krona);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.presentacion__enlaces__link {
+    width: 50%;
+    /*background-color: #22D4FD;  /*color del boton*/
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 8px;  /*borde del boton*/
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none; /*quita el subrayado del texto*/
+    color: var(--color-secundario);
+    border: 2px  solid var(--color-terciario); /*1 tamaño del borde, estilo o tipo, color  */
+    display:flex; 
+    justify-content: center;
+    gap: 10px; /*espaco entre imagen y texto de instagram -....*/
+
+}
+
+.presentacion__enlaces__link:hover {  /*cambia de color el boton cuando nos posicionamos sobre él*/
+    background-color: var(--color-hover);
+}
+
+.presentacion__imagen{
+    width: 50%;
+}
+
+.footer{
+    background-color: var(--color-terciario);
+    padding: 1.5rem;
+    color: var(--color-primario);
+    text-align: center;
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+@media (max-width: 1200px) { /*para que la imagen se ajuste al dispositivo segun el tamaño de la pantlla*/
+
+    .header{
+    padding: 10%;
+    }
+
+    .header__menu{
+        justify-content: center;
+    }
+
+    .presentacion{
+        flex-direction: column-reverse; /**posiciona la imagen al principio*/
+        padding: 5%;
+    }
+
+    .presentacion__contenido{
+    width: auto;  /* se adapta el elmento padre*/ 
+    }
+    
+}
+
